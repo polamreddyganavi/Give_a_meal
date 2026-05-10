@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | GIVE A MEAL</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    .hidden {
+      display: none;
+    }
+    .selection-buttons {
+      text-align: center;
+      margin: 40px 0;
+    }
+    .selection-buttons button {
+      padding: 10px 20px;
+      margin: 10px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .contact-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  gap: 40px;
+  background: #f5f7fa;
+}
+
+.contact-form-box {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 450px;
+}
+
+.contact-form-box h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.selection-buttons {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.selection-buttons button {
+  padding: 10px 20px;
+  margin: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  border: 2px solid #00bcd4;
+  background-color: white;
+  color: #00bcd4;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.selection-buttons button:hover {
+  background-color: #00bcd4;
+  color: white;
+}
+
+form.contact-form input,
+form.contact-form textarea {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+form.contact-form button[type="submit"] {
+  background-color: #00bcd4;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 18px;
+  width: 100%;
+  margin-top: 10px;
+}
+
+form.contact-form button[type="submit"]:hover {
+  background-color: #0097a7;
+}
+
+.contact-image-box img {
+  width: 400px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.veg-nonveg-buttons {
+  margin: 10px 0;
+}
+
+.veg-nonveg-buttons button {
+  padding: 8px 16px;
+  margin: 5px;
+  font-size: 14px;
+  cursor: pointer;
+  border: 2px solid #ccc;
+  background-color: white;
+  border-radius: 5px;
+}
+
+.veg-nonveg-buttons button.selected {
+  background-color: #4CAF50;
+  color: white;
+  border-color: #4CAF50;
+}
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo">
+      <img src="https://iconape.com/wp-content/png_logo_vector/hotel-3.png" alt="Logo">
+      <a href="https://www.instagram.com/give_a_meal_/" target="_blank" class="instagram-btn">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" />
+    </a>
+      <h1>GIVE A MEAL</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="contact-container">
+      <div class="contact-form-box">
+        <!-- Step 1: Ask whether Donor or Receiver -->
+        <section class="selection-buttons">
+          <h2>Are you a Donor or Receiver?</h2>
+          <button onclick="showForm('Donor')">Donor</button>
+          <button onclick="showForm('Receiver')">Receiver</button>
+        </section>
+  
+        <!-- Step 2: Contact Form (hidden initially) -->
+        <section class="contact-form-section hidden" id="contactFormSection">
+          <form class="contact-form" action="https://submit-form.com/IcsKFFYhR" method="POST">
+            <h2 id="formHeading">Contact Us</h2>
+  
+            <input type="hidden" id="userType" name="userType" value="">
+  
+            <!-- Common Fields -->
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your Name" required />
+  
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Your Email" required />
+  
+            <!-- Donor specific fields -->
+            <div id="donorFields" class="hidden">
+              <label for="donorAddress">Address</label>
+              <input type="text" id="donorAddress" name="address" placeholder="Your Address" />
+  
+              <label for="donorPhone">Contact Number</label>
+              <input type="text" id="donorPhone" name="phone" placeholder="Your Phone Number" />
+  
+              <label>Veg or Non-Veg</label>
+              <div class="veg-nonveg-buttons">
+                <button type="button" id="vegBtn" onclick="selectMealType('Veg')">Veg</button>
+                <button type="button" id="nonVegBtn" onclick="selectMealType('Non-Veg')">Non-Veg</button>
+              </div>
+              <input type="hidden" id="mealType" name="mealType" value="">
+            </div>
+  
+            <!-- Receiver specific fields -->
+            <div id="receiverFields" class="hidden">
+              <label for="trustName">Trust or Committee Name</label>
+              <input type="text" id="trustName" name="trustName" placeholder="Trust/Committee Name" />
+  
+              <label for="receiverAddress">Address</label>
+              <input type="text" id="receiverAddress" name="address" placeholder="Your Address" />
+  
+              <label for="receiverPhone">Phone Number</label>
+              <input type="text" id="receiverPhone" name="phone" placeholder="Your Phone Number" />
+            </div>
+  
+            <!-- Message Field -->
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+  
+            <button type="submit">Send</button>
+          </form>
+        </section>
+      </div>
+  
+      <div class="contact-image-box">
+        <img src="https://st.depositphotos.com/1570716/4101/i/450/depositphotos_41018917-stock-photo-businessman-push-to-contact-us.jpg" alt="Contact Illustration">
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p><i class="fas fa-phone-alt"></i> Contact: 9964430151</p>
+    <p><i class="fab fa-whatsapp"></i> WhatsApp Number: 7975941349</p>
+    <p><i class="fas fa-phone"></i> Phone: 8618194213, 7483743791</p>
+    <p>&copy; 2025 GIVE A MEAL. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    function showForm(type) {
+      document.querySelector('.selection-buttons').classList.add('hidden');
+      document.getElementById('contactFormSection').classList.remove('hidden');
+      document.getElementById('userType').value = type;
+      document.getElementById('formHeading').innerText = "Contact Us - " + type;
+
+      if (type === "Donor") {
+        document.getElementById('donorFields').classList.remove('hidden');
+        document.getElementById('receiverFields').classList.add('hidden');
+        document.getElementById('donorAddress').required = true;
+        document.getElementById('donorPhone').required = true;
+        document.getElementById('trustName').required = false;
+        document.getElementById('receiverAddress').required = false;
+        document.getElementById('receiverPhone').required = false;
+      } else {
+        document.getElementById('receiverFields').classList.remove('hidden');
+        document.getElementById('donorFields').classList.add('hidden');
+        document.getElementById('trustName').required = true;
+        document.getElementById('receiverAddress').required = true;
+        document.getElementById('receiverPhone').required = true;
+        document.getElementById('donorAddress').required = false;
+        document.getElementById('donorPhone').required = false;
+      }
+    }
+
+    function selectMealType(type) {
+      document.getElementById('mealType').value = type;
+
+      // Toggle button color
+      if (type === "Veg") {
+        document.getElementById('vegBtn').classList.add('selected');
+        document.getElementById('nonVegBtn').classList.remove('selected');
+      } else {
+        document.getElementById('nonVegBtn').classList.add('selected');
+        document.getElementById('vegBtn').classList.remove('selected');
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | GIVE A MEAL</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    #services {
+      position: relative;
+      padding: 50px 10px;
+      background-image: url('https://t4.ftcdn.net/jpg/03/78/97/59/360_F_378975954_G39M4ptXAjxKy80gbBIEo0wqBkk89gBF.jpg'); /* Change to your actual image path */
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      color: black;
+      text-align: center;
+    }
+  
+    #services::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.5); /* Overlay for readability */
+      z-index: 0;
+    }
+  
+    #services h2,
+    #services ul {
+      position: relative;
+      z-index: 1;
+    }
+  
+    #services h2 {
+      font-size: 3em;
+      margin-bottom: 30px;
+    }
+  
+    #services ul {
+      list-style: none;
+      padding: 0;
+    }
+  
+    #services li {
+      font-size: 1.6em;
+      margin: 20px 0;
+    }
+  
+    #services i {
+      margin-right: 10px;
+      color: #ffd700;
+    }
+  </style>
+
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="https://iconape.com/wp-content/png_logo_vector/hotel-3.png" alt="Logo">
+      
+      <a href="https://www.instagram.com/give_a_meal_/" target="_blank" class="instagram-btn">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" />
+    </a>
+      <h1>GIVE A MEAL</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="services">
+      <h2>Our Services</h2>
+      <div class="services-circle-container">
+  
+        <div class="service-item top">
+          <i class="fas fa-donate"></i>
+          <h3>Food Collection</h3>
+          <p>Gather surplus food from donors to prevent waste and feed the hungry.</p>
+        </div>
+  
+        <div class="service-item top-right">
+          <i class="fas fa-truck"></i>
+          <h3>Safe Transportation</h3>
+          <p>Secure and swift logistics to maintain food quality during delivery.</p>
+        </div>
+  
+        <div class="service-item bottom-right">
+          <i class="fas fa-hands-helping"></i>
+          <h3>Volunteer Programs</h3>
+          <p>Mobilize volunteers for food packing, sorting, and distribution activities.</p>
+        </div>
+  
+        <div class="service-item bottom">
+          <i class="fas fa-leaf"></i>
+          <h3>Sustainability Efforts</h3>
+          <p>Promote eco-friendly methods to reduce food wastage and support communities.</p>
+        </div>
+  
+        <div class="service-item bottom-left">
+          <i class="fas fa-mobile-alt"></i>
+          <h3>Mobile App Access</h3>
+          <p>Connect instantly with food banks and shelters via our mobile platform.</p>
+        </div>
+  
+        <div class="service-item top-left">
+          <i class="fas fa-seedling"></i>
+          <h3>Community Gardens</h3>
+          <p>Support local food growing initiatives to ensure fresh produce for all.</p>
+        </div>
+  
+        <div class="center-image">
+          <img src="https://thumbs.dreamstime.com/b/bright-yellow-background-large-wooden-pencil-white-sheet-paper-text-our-services-bright-yellow-250901527.jpg" alt="Center Image">
+        </div>
+  
+      </div>
+    </section>
+  
+    <style>
+      .services-circle-container {
+        position: relative;
+        width: 800px;
+        height: 800px;
+        margin: 0 auto;
+        margin-top: 50px;
+      }
+  
+      .service-item {
+        background: #0056b3;
+        color: #fff;
+        border-radius: 50%;
+        width: 200px;
+        height: 200px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+        padding: 15px;
+        position: absolute;
+        z-index: 1;
+      }
+  
+      .service-item i {
+        font-size: 30px;
+        margin-bottom: 8px;
+        color: #ffd700;
+      }
+  
+      .service-item h3 {
+        font-size: 1.5em;
+        margin-bottom: 5px;
+      }
+  
+      .service-item p {
+        font-size: 1.0em;
+        margin: 0;
+        padding: 0 5px;
+      }
+  
+      .top {
+        top: 0;
+        left: 50%;
+        transform: translateX(-50%);
+      }
+  
+      .top-right {
+        top: 20%;
+        right: 0;
+        transform: translateY(-50%);
+      }
+  
+      .bottom-right {
+        bottom: 20%;
+        right: 0;
+        transform: translateY(50%);
+      }
+  
+      .bottom {
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+      }
+  
+      .bottom-left {
+        bottom: 20%;
+        left: 0;
+        transform: translateY(50%);
+      }
+  
+      .top-left {
+        top: 20%;
+        left: 0;
+        transform: translateY(-50%);
+      }
+  
+      .center-image {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 250px;
+        height: 250px;
+        background: white;
+        border-radius: 50%;
+        overflow: hidden;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+        z-index: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+  
+      .center-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+  
+      @media (max-width: 800px) {
+        .services-circle-container {
+          width: 100%;
+          height: auto;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+        }
+  
+        .service-item, .center-image {
+          position: static;
+          margin: 20px 0;
+          transform: none;
+        }
+      }
+    </style>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 GIVE A MEAL. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
